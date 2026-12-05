@@ -35,7 +35,7 @@
 
 ## 🌍 Portfolio
 
-👉 **[Portfolio saytimni ko'rish](https://SHU-YERGA-VERCEL-HAVOLASINI-QOYING)**
+👉 **[Portfolio saytimni ko'rish](https://muhammadzayd-portfolio.vercel.app/)**
 
 ## 📬 Bog'lanish
 
